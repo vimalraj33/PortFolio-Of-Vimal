@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="K Vimalraj – Java Developer & Full Stack Fresher based in Chennai. Passionate about building scalable software solutions." />
+  <meta name="keywords" content="Java Developer, Spring Boot, React, Full Stack, Fresher, Chennai, K Vimalraj" />
+  <meta name="author" content="K Vimalraj" />
+  <title>K Vimalraj | Java Developer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░ LOADER ░░ -->
+  <div id="loader" class="loader">
+    <div class="loader__inner">
+      <div class="loader__ring"></div>
+      <span class="loader__text">VR</span>
+    </div>
+  </div>
+
+  <!-- ░░ CURSOR ░░ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <nav class="nav" id="navbar">
+    <div class="nav__logo">
+      <span class="nav__logo-text">VR<span class="accent">.</span></span>
+    </div>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#hero" class="nav__link active">Home</a></li>
+      <li><a href="#about" class="nav__link">About</a></li>
+      <li><a href="#skills" class="nav__link">Skills</a></li>
+      <li><a href="#projects" class="nav__link">Projects</a></li>
+      <li><a href="#experience" class="nav__link">Experience</a></li>
+      <li><a href="#certifications" class="nav__link">Certs</a></li>
+      <li><a href="#contact" class="nav__link">Contact</a></li>
+    </ul>
+    <div class="nav__actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-moon" id="themeIcon"></i>
+      </button>
+      <a href="#contact" class="btn btn--nav">Hire Me</a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ░░ HERO ░░ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__grid"></div>
+      <div class="hero__glow hero__glow--1"></div>
+      <div class="hero__glow hero__glow--2"></div>
+      <div class="hero__orbs">
+        <div class="orb orb--1"></div>
+        <div class="orb orb--2"></div>
+        <div class="orb orb--3"></div>
+      </div>
+    </div>
+    <div class="container hero__container">
+      <div class="hero__content">
+        <div class="hero__badge reveal">
+          <span class="badge-dot"></span>
+          Available for opportunities
+        </div>
+        <h1 class="hero__name reveal">
+          <span class="hero__name-line">K Vimalraj</span>
+        </h1>
+        <div class="hero__role reveal">
+          <span class="role-static">I'm a </span>
+          <span class="role-typed" id="typedText"></span>
+          <span class="cursor-blink">|</span>
+        </div>
+        <p class="hero__desc reveal">
+          Crafting robust, scalable software solutions with clean code and a passion for problem-solving. Based in Chennai, India.
+        </p>
+        <div class="hero__cta reveal">
+          <a href="#" class="btn btn--primary" id="downloadResume">
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+          <a href="#contact" class="btn btn--outline">
+            <i class="fas fa-paper-plane"></i> Hire Me
+          </a>
+        </div>
+        <div class="hero__stats reveal">
+          <div class="stat">
+            <span class="stat__num">5+</span>
+            <span class="stat__label">Projects</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__num">7+</span>
+            <span class="stat__label">Skills</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__num">1</span>
+            <span class="stat__label">Internship</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__visual reveal">
+        <div class="hero__photo-wrap">
+          <div class="hero__photo-ring"></div>
+          <div class="hero__photo-ring hero__photo-ring--2"></div>
+          <div class="hero__photo">
+            <div class="hero__photo-placeholder">
+              <img src="./image/vimal_photo.jpg" alt="K Vimalraj" />
+              <span>Photo</span>
+            </div>
+          </div>
+          <!-- Floating tech tags -->
+          <div class="tech-tag tech-tag--1"><i class="fab fa-java"></i> Java</div>
+          <div class="tech-tag tech-tag--2"><i class="fab fa-react"></i> React</div>
+          <div class="tech-tag tech-tag--3"><i class="fas fa-leaf"></i> Spring</div>
+          <div class="tech-tag tech-tag--4"><i class="fas fa-database"></i> MySQL</div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="hero__scroll" aria-label="Scroll down">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll</span>
+    </a>
+  </section>
+
+  <!-- ░░ ABOUT ░░ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">01 — About</span>
+        <h2 class="section__title">Who I Am</h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__image reveal">
+          <div class="about__image-card glass">
+            <div class="about__image-placeholder">
+              <i class="fas fa-code"></i>
+            </div>
+            <div class="about__image-info">
+              <div class="about__info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Chennai, Tamil Nadu</span>
+              </div>
+              <div class="about__info-item">
+                <i class="fas fa-graduation-cap"></i>
+                <span>B.E CSE, 2025</span>
+              </div>
+              <div class="about__info-item">
+                <i class="fas fa-briefcase"></i>
+                <span>Open to Work</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about__content reveal">
+          <h3 class="about__subtitle">Java Developer & Aspiring Full Stack Engineer</h3>
+          <p class="about__para">
+            I'm a passionate and driven Computer Science graduate (2025) from Chennai with a deep love for building software that solves real problems. My journey began with Java — and it quickly expanded into the full spectrum of modern development.
+          </p>
+          <p class="about__para">
+            From crafting RESTful APIs with Spring Boot to building responsive React frontends, I thrive at every layer of the stack. I believe great software isn't just functional — it's clean, maintainable, and built with purpose.
+          </p>
+          <div class="about__strengths">
+            <div class="strength glass">
+              <i class="fas fa-bolt"></i>
+              <div>
+                <strong>Quick Learner</strong>
+                <p>Adapt fast to new technologies and frameworks</p>
+              </div>
+            </div>
+            <div class="strength glass">
+              <i class="fas fa-puzzle-piece"></i>
+              <div>
+                <strong>Problem Solver</strong>
+                <p>Analytical mindset for complex challenges</p>
+              </div>
+            </div>
+            <div class="strength glass">
+              <i class="fas fa-fire"></i>
+              <div>
+                <strong>Hard Worker</strong>
+                <p>Dedicated to delivering quality results</p>
+              </div>
+            </div>
+            <div class="strength glass">
+              <i class="fas fa-users"></i>
+              <div>
+                <strong>Team Player</strong>
+                <p>Collaborative and communicative in teams</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ SKILLS ░░ -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">02 — Skills</span>
+        <h2 class="section__title">Tech Arsenal</h2>
+      </div>
+      <div class="skills__grid">
+
+        <!-- Skill Card: Java -->
+        <div class="skill-card glass reveal">
+          <div class="skill-card__icon skill-card__icon--java">
+            <i class="fab fa-java"></i>
+          </div>
+          <div class="skill-card__info">
+            <div class="skill-card__header">
+              <h4>Java</h4>
+              <span class="skill-card__level">Advanced</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__fill" data-width="88"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill Card: Spring Boot -->
+        <div class="skill-card glass reveal">
+          <div class="skill-card__icon skill-card__icon--spring">
+            <i class="fas fa-leaf"></i>
+          </div>
+          <div class="skill-card__info">
+            <div class="skill-card__header">
+              <h4>Spring Boot</h4>
+              <span class="skill-card__level">Intermediate</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__fill" data-width="78"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill Card: React -->
+        <div class="skill-card glass reveal">
+          <div class="skill-card__icon skill-card__icon--react">
+            <i class="fab fa-react"></i>
+          </div>
+          <div class="skill-card__info">
+            <div class="skill-card__header">
+              <h4>React</h4>
+              <span class="skill-card__level">Intermediate</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__fill" data-width="75"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill Card: JavaScript -->
+        <div class="skill-card glass reveal">
+          <div class="skill-card__icon skill-card__icon--js">
+            <i class="fab fa-js"></i>
+          </div>
+          <div class="skill-card__info">
+            <div class="skill-card__header">
+              <h4>JavaScript</h4>
+              <span class="skill-card__level">Intermediate</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__fill" data-width="72"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill Card: HTML/CSS -->
+        <div class="skill-card glass reveal">
+          <div class="skill-card__icon skill-card__icon--html">
+            <i class="fab fa-html5"></i>
+          </div>
+          <div class="skill-card__info">
+            <div class="skill-card__header">
+              <h4>HTML / CSS</h4>
+              <span class="skill-card__level">Advanced</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__fill" data-width="85"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill Card: MySQL -->
+        <div class="skill-card glass reveal">
+          <div class="skill-card__icon skill-card__icon--db">
+            <i class="fas fa-database"></i>
+          </div>
+          <div class="skill-card__info">
+            <div class="skill-card__header">
+              <h4>MySQL</h4>
+              <span class="skill-card__level">Intermediate</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__fill" data-width="74"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill Card: Git -->
+        <div class="skill-card glass reveal">
+          <div class="skill-card__icon skill-card__icon--git">
+            <i class="fab fa-git-alt"></i>
+          </div>
+          <div class="skill-card__info">
+            <div class="skill-card__header">
+              <h4>Git / GitHub</h4>
+              <span class="skill-card__level">Proficient</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__fill" data-width="80"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill Card: REST API -->
+        <div class="skill-card glass reveal">
+          <div class="skill-card__icon skill-card__icon--api">
+            <i class="fas fa-code-branch"></i>
+          </div>
+          <div class="skill-card__info">
+            <div class="skill-card__header">
+              <h4>REST API</h4>
+              <span class="skill-card__level">Intermediate</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__fill" data-width="76"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Tech Badges -->
+      <div class="skills__badges reveal">
+        <span class="badge glass">OOP</span>
+        <span class="badge glass">MVC</span>
+        <span class="badge glass">Agile</span>
+        <span class="badge glass">Postman</span>
+        <span class="badge glass">VS Code</span>
+        <span class="badge glass">IntelliJ</span>
+        <span class="badge glass">Linux</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ PROJECTS ░░ -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">03 — Projects</span>
+        <h2 class="section__title">Featured Work</h2>
+      </div>
+      <div class="projects__grid">
+
+        <!-- Project 1 – FreshCatch -->
+        <div class="project-card glass reveal project-card--featured">
+          <div class="project-card__badge">Featured</div>
+          <div class="project-card__header">
+            <div class="project-card__icon project-card__icon--blue">
+              <i class="fas fa-fish"></i>
+            </div>
+            <div class="project-card__links">
+              <a href="#" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" class="project-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-card__title">FreshCatch E-Commerce</h3>
+          <p class="project-card__desc">
+            A full-featured online seafood marketplace with real-time inventory, cart management, order tracking, and payment gateway integration. Built with a React SPA frontend and robust Spring Boot REST API backend.
+          </p>
+          <div class="project-card__tech">
+            <span>React</span>
+            <span>Spring Boot</span>
+            <span>MySQL</span>
+            <span>REST API</span>
+            <span>Payment Gateway</span>
+          </div>
+          <div class="project-card__footer">
+            <a href="#" class="btn btn--sm btn--primary">Live Demo</a>
+            <a href="#" class="btn btn--sm btn--ghost">Source Code</a>
+          </div>
+        </div>
+
+        <!-- Project 2 – Event Management -->
+        <div class="project-card glass reveal">
+          <div class="project-card__header">
+            <div class="project-card__icon project-card__icon--green">
+              <i class="fas fa-calendar-alt"></i>
+            </div>
+            <div class="project-card__links">
+              <a href="#" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" class="project-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-card__title">College Event Management</h3>
+          <p class="project-card__desc">
+            A student portal enabling seamless event discovery, registration, and management for college events. Features admin dashboards, attendance tracking, and automated notifications.
+          </p>
+          <div class="project-card__tech">
+            <span>Java</span>
+            <span>Spring Boot</span>
+            <span>MySQL</span>
+            <span>HTML/CSS</span>
+          </div>
+          <div class="project-card__footer">
+            <a href="#" class="btn btn--sm btn--primary">Live Demo</a>
+            <a href="#" class="btn btn--sm btn--ghost">Source Code</a>
+          </div>
+        </div>
+
+        <!-- Project 3 – Portfolio -->
+        <div class="project-card glass reveal">
+          <div class="project-card__header">
+            <div class="project-card__icon project-card__icon--purple">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <div class="project-card__links">
+              <a href="#" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" class="project-link" title="Live"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Personal Portfolio Website</h3>
+          <p class="project-card__desc">
+            This very portfolio — built from scratch with pixel-perfect precision, dark/light themes, smooth animations, and fully responsive design. Zero frameworks. Pure craftsmanship.
+          </p>
+          <div class="project-card__tech">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>Animations</span>
+          </div>
+          <div class="project-card__footer">
+            <a href="#" class="btn btn--sm btn--primary">Live Demo</a>
+            <a href="#" class="btn btn--sm btn--ghost">Source Code</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ RESUME ░░ -->
+  <section class="resume section" id="resume">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">04 — Resume</span>
+        <h2 class="section__title">My Resume</h2>
+      </div>
+      <div class="resume__card glass reveal">
+        <div class="resume__preview">
+          <div class="resume__page">
+            <div class="resume__page-header">
+              <div class="resume__page-avatar"></div>
+              <div>
+                <div class="resume__page-line resume__page-line--name"></div>
+                <div class="resume__page-line resume__page-line--role"></div>
+              </div>
+            </div>
+            <div class="resume__page-section">
+              <div class="resume__page-line resume__page-line--title"></div>
+              <div class="resume__page-line resume__page-line--text"></div>
+              <div class="resume__page-line resume__page-line--text short"></div>
+            </div>
+            <div class="resume__page-section">
+              <div class="resume__page-line resume__page-line--title"></div>
+              <div class="resume__page-line resume__page-line--text"></div>
+              <div class="resume__page-line resume__page-line--text medium"></div>
+              <div class="resume__page-line resume__page-line--text short"></div>
+            </div>
+            <div class="resume__page-section">
+              <div class="resume__page-line resume__page-line--title"></div>
+              <div class="resume__page-chips">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="resume__info">
+          <h3>K Vimalraj</h3>
+          <p class="resume__info-role">Java Developer | Full Stack Fresher</p>
+          <p class="resume__info-desc">My resume covers my education, technical skills, projects, and internship experience — crafted to stand out to top tech recruiters.</p>
+          <ul class="resume__highlights">
+            <li><i class="fas fa-check-circle"></i> B.E Computer Science — 2025</li>
+            <li><i class="fas fa-check-circle"></i> Java & Spring Boot specialist</li>
+            <li><i class="fas fa-check-circle"></i> Full stack project experience</li>
+            <li><i class="fas fa-check-circle"></i> Banking internship certified</li>
+          </ul>
+          <a href="#" class="btn btn--primary" id="downloadResume2">
+            <i class="fas fa-download"></i> Download CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ EXPERIENCE ░░ -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">Hands On — Experience</span>
+        <h2 class="section__title">Journey So Far</h2>
+      </div>
+      <div class="timeline">
+
+        <!-- Internship -->
+        <div class="timeline__item reveal">
+          <div class="timeline__dot">
+            <i class="fas fa-university"></i>
+          </div>
+          <div class="timeline__card glass">
+            <div class="timeline__card-header">
+              <div>
+                <h3 class="timeline__title">Banking Operations Intern</h3>
+                <p class="timeline__company">Banking Sector — Internship Program</p>
+              </div>
+              <span class="timeline__date">2024</span>
+            </div>
+            <p class="timeline__desc">
+              Gained hands-on experience in day-to-day banking operations, customer service, and finance workflows. Developed strong professional communication and analytical skills by assisting with data management, transaction handling, and operational processes.
+            </p>
+            <div class="timeline__tags">
+              <span>Customer Handling</span>
+              <span>Finance Operations</span>
+              <span>Data Management</span>
+              <span>Professional Communication</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div class="timeline__item reveal">
+          <div class="timeline__dot timeline__dot--edu">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="timeline__card glass">
+            <div class="timeline__card-header">
+              <div>
+                <h3 class="timeline__title">B.E Computer Science & Engineering</h3>
+                <p class="timeline__company">Tamil Nadu, India</p>
+              </div>
+              <span class="timeline__date">2021 — 2025</span>
+            </div>
+            <p class="timeline__desc">
+              Four years of rigorous computer science education covering data structures, algorithms, operating systems, databases, and software engineering. Built multiple full-stack projects and participated in hackathons.
+            </p>
+            <div class="timeline__tags">
+              <span>DSA</span>
+              <span>OOP</span>
+              <span>DBMS</span>
+              <span>Software Engineering</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CERTIFICATIONS ░░ -->
+  <section class="certifications section" id="certifications">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">06 — Certifications</span>
+        <h2 class="section__title">Credentials</h2>
+      </div>
+      <div class="certs__grid">
+
+        <div class="cert-card glass reveal">
+          <div class="cert-card__ribbon">Verified</div>
+          <div class="cert-card__icon">
+            <i class="fab fa-java"></i>
+          </div>
+          <h4 class="cert-card__title">Java Full Stack Development</h4>
+          <p class="cert-card__issuer">Certified Training Program</p>
+          <p class="cert-card__desc">Comprehensive training in Java, Spring Boot, React, MySQL, REST APIs, and Git. Covered full SDLC practices.</p>
+          <div class="cert-card__footer">
+            <span class="cert-card__year">2024</span>
+            <a href="#" class="cert-card__link">View Certificate <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="cert-card glass reveal">
+          <div class="cert-card__icon cert-card__icon--blue">
+            <i class="fas fa-code"></i>
+          </div>
+          <h4 class="cert-card__title">Web Development Fundamentals</h4>
+          <p class="cert-card__issuer">Online Certification</p>
+          <p class="cert-card__desc">HTML5, CSS3, JavaScript, responsive design, and modern web standards — building production-ready websites.</p>
+          <div class="cert-card__footer">
+            <span class="cert-card__year">2023</span>
+            <a href="#" class="cert-card__link">View Certificate <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="cert-card glass reveal">
+          <div class="cert-card__icon cert-card__icon--green">
+            <i class="fab fa-git-alt"></i>
+          </div>
+          <h4 class="cert-card__title">Git & GitHub Mastery</h4>
+          <p class="cert-card__issuer">Version Control Certification</p>
+          <p class="cert-card__desc">Professional version control, branching strategies, pull requests, and collaborative development workflows.</p>
+          <div class="cert-card__footer">
+            <span class="cert-card__year">2024</span>
+            <a href="#" class="cert-card__link">View Certificate <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CONTACT ░░ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">07 — Contact</span>
+        <h2 class="section__title">Let's Connect</h2>
+        <p class="section__subtitle">Have an opportunity? I'd love to hear from you.</p>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__info reveal">
+          <h3 class="contact__info-title">Get in touch</h3>
+          <p class="contact__info-desc">I'm currently open to full-time software development opportunities. Whether you have a question, an offer, or just want to say hi — my inbox is always open.</p>
+          <div class="contact__details">
+            <a href="mailto:vimalraj@email.com" class="contact__item glass">
+              <div class="contact__item-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="contact__item-label">Email</span>
+                <span class="contact__item-value">thrajvimal@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+91XXXXXXXXXX" class="contact__item glass">
+              <div class="contact__item-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <span class="contact__item-label">Phone</span>
+                <span class="contact__item-value">+91 6381282634</span>
+              </div>
+            </a>
+            <div class="contact__item glass">
+              <div class="contact__item-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <span class="contact__item-label">Location</span>
+                <span class="contact__item-value">Chennai, Tamil Nadu, India</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact__socials">
+            <a href="https://github.com/vimalraj33" class="social-btn" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="www.linkedin.com/in/vimal-raj-k-8211152a4" class="social-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/hardikvimal.003" class="social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="mailto:thrajvimal@email.com" class="social-btn" title="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="contact__form-wrap reveal">
+          <form class="contact__form glass" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required />
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required />
+              <span class="form-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" id="subject" name="subject" class="form-input" placeholder="Job Opportunity" />
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell me about the opportunity..." rows="5" required></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+              <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+              <span class="btn-loading hidden"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+            </button>
+            <div class="form-success hidden" id="formSuccess">
+              <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <span class="nav__logo-text">VR<span class="accent">.</span></span>
+          <p>Java Developer | Full Stack Fresher<br/>Chennai, India</p>
+        </div>
+        <div class="footer__links">
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer__socials">
+          <a href="#" class="social-btn" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="mailto:vimalraj@email.com" class="social-btn" title="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 K Vimalraj. Designed & Built with <i class="fas fa-heart"></i> in Chennai.</p>
+        <p class="footer__made">Available for full-time opportunities</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ░░ BACK TO TOP ░░ -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
